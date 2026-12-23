@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Senturia Nam Sài Gòn | Mockup leaflet</title>
+<meta name="description" content="Mockup bản in leaflet Senturia Nam Sài Gòn.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500&family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Senturia Nam Sài Gòn</h1>
+  <div class="tools">
+    <button id="foil" type="button" aria-pressed="true">Ép kim: bật</button>
+    <button id="read" type="button">Xem gần</button>
+  </div>
+</header>
+<main id="stage" aria-label="Mockup leaflet, kéo ngang để lật trang"><canvas id="c"></canvas><p id="load" role="status">Đang mở leaflet…</p></main>
+<footer>
+  <div class="cap" aria-live="polite"><strong id="title"></strong><span id="note"></span></div>
+  <div class="nav">
+    <button id="prev" type="button" aria-label="Trang trước"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <input id="bar" type="range" min="0" max="16" value="0" step="1" aria-label="Vị trí trong leaflet">
+    <button id="next" type="button" aria-label="Trang sau"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <p class="fine">Hình minh họa. Vị trí và màu ép kim, giấy, màu in chốt theo mẫu in thử.</p>
+</footer>
+<dialog id="flat" aria-label="Xem gần trang in">
+  <div class="fbar"><span id="ftitle"></span><span><button id="fprev" type="button" aria-label="Trang trước"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="fnext" type="button" aria-label="Trang sau"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><button id="fzoom" type="button">Phóng to</button><button id="fclose" type="button">Đóng</button></span></div>
+  <div id="fview"><div id="sheet"><canvas id="fimg" role="img"></canvas></div></div>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
